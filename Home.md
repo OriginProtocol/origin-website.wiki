@@ -3,9 +3,16 @@ Origin Protocol Website
 
 Testing
 ---
-CURL to confirm bots can't post to form
+CURL to confirm bots can't post to form.
+
+*Localhost*
 ```
-$ curl -v -X POST -d "name=Tester+McTestface&company_name=Scrubber%2C+LLC&email=tester%2B1234%40gmail.com&website=https%3A%2F%2Fscrubber.social&note=&g-recaptcha-response=" https://www.originprotocol.com/partners/interest
+curl -v -X POST -d "name=Tester+McTestface&company_name=Scrubber%2C+LLC&email=tester%2B1234%40gmail.com&website=https%3A%2F%2Fscrubber.social&note=&g-recaptcha-response=" http://127.0.0.1:5000/partners/interest
+```
+
+*Production*
+```
+curl -v -X POST -d "name=Tester+McTestface&company_name=Scrubber%2C+LLC&email=tester%2B1234%40gmail.com&website=https%3A%2F%2Fscrubber.social&note=&g-recaptcha-response=" https://www.originprotocol.com/partners/interest
 ```
 
 Ideal response:
