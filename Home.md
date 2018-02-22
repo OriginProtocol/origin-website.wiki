@@ -3,6 +3,16 @@ Origin Protocol Website
 
 Testing
 ---
+
+Common Troublespots
+
+- [ ] RTL languages: Hebrew/Arabic
+- [ ] Presale and partner interest forms
+- [ ] Ingognito mode to force extended recaptcha challenge
+- [ ] Make sure recaptcha denying automated requests (see below)
+
+
+
 CURL to confirm bots can't post to form.
 
 *Localhost*
