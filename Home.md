@@ -6,10 +6,10 @@ Testing
 
 Common Troublespots
 
-- [ ] RTL languages: Hebrew/Arabic
-- [ ] Presale and partner interest forms
-- [ ] Ingognito mode to force extended recaptcha challenge
-- [ ] Make sure recaptcha denying automated requests (see below)
+- [X] RTL languages: Hebrew/Arabic
+- [X] Presale and partner interest forms
+- [X] Ingognito mode to force extended recaptcha challenge
+- [X] Make sure recaptcha denying automated requests (see below)
 
 
 
